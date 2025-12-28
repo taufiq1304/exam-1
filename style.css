@@ -1,0 +1,58 @@
+.parent {
+
+    display: flex;
+    gap: 20px;
+
+    justify-content: center;
+    align-items: center;
+
+}
+
+img {
+    width: 100px;
+    height: 100px;
+
+}
+
+.parent2 {
+    display: flex;
+    gap: 20px;
+
+    justify-content: center;
+    align-items: center;
+
+}
+
+.Child2 {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 300px;
+    padding: 10px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.minibox {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center
+}
+
+.parent3 {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 40px;
+}
+.child3{
+    text-align: center;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+}
